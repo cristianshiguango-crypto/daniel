@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<!--
+======================================
+Sistema de refistro de estudiante
+======================================
+-->
+<html>
+    <head>
+        <title>Registro de estudiantes</title>
+        <style>
+            /* Diseño general de la pagina*/
+            body{
+                background-color:#EBF5FB;
+                font-family:Arial;
+            }
+            /*Titulo principal*/
+            h1{
+                color:#21618C;
+            }
+            /*Contenedor principal*/
+            .contenedor{
+                width:500px;
+                margin:auto;
+                background:white;
+                padding:20px;
+                border-radius:15px;
+                box-shadow:0px 0px 10px gray;
+            }
+            /*Etiketas*/
+            label{
+                font-size:18px;
+                font-weight:bold;
+            }
+            /*caja de texto*/
+            input{
+                width:100%;
+                padding:8px;
+                margin-top:5px;
+                margin-bottom:15px;
+            }
+            /*Boton*/
+            button{
+                background-color:#28B463;
+                color:white;
+                border:none;
+                padding:10px;
+                width:100%;
+                font-size:18px;
+                cursor:pointer;
+            }
+            button{
+                background-color:#239B56;
+            }
+            /*Area resultado*/
+            #resultado{
+                margin-top:20px;
+                background-color:#D5F5E3;
+                padding:15px;
+                border-radius:15px;
+            }
+        </style>
+        
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <!--Titulo-->
+        <h1>Registro de estudintes</h1>
+        <!--Formulario-->
+        <div class="contenedor">
+            <label>Nombre:</label>
+            <input type="text" id="nombre">
+            <label>Edad:</label>
+            <input type="number" id="edad">
+            <label>Correo:</label>
+            <input type="email" id="correo">
+            <label>Carrera:</label>
+            <input type="text" id="carrera">
+            <!-- Boton -->
+            <button onclick="mostrarDatos()">
+                Mostrar informacion
+            </button>
+            <!--Resultados-->
+            <div id="resultado">
+                La informaciòn aparece aquì.
+            </div>
+        </div>
+        <script>
+            //Funcion que optiene los datos del formulario
+            function mostrarDatos(){
+                //capturar datos
+                let nombre = document.getElementById("nombre").value;
+                let Edad = document.getElementById("edad").value;
+                let correo = document.getElementById("correo").value;
+                let carrera = document.getElementById("carrera").value;
+                //Mostrar informasion
+                document.getElementById("resultado").innerHTML =
+                        "<h3>Informacion registrada</h3>" +
+                        "<b>Nombre:</b>" + nombre + "<br>" +
+                        "<b>Edad:</b>" + Edad + "<br>" +
+                        "<b>Correo:</b>" + correo + "<br>" +
+                        "<b>Carrera:</b>" + carrera;
+            }
+        </script>
+    </body>
+</html>
